@@ -19,6 +19,10 @@ export default function Header({ presentation, onTogglePresentation, theme, onCy
           2016–2026 &nbsp;/&nbsp; A history of dbt &nbsp;/&nbsp;{" "}
           <a href="https://republicofdata.io" className="text-accent underline-offset-2 hover:underline">
             RepublicOfData.io
+          </a>{" "}
+          &nbsp;/&nbsp;{" "}
+          <a href="https://labs.republicofdata.io/" className="whitespace-nowrap text-accent underline-offset-2 hover:underline">
+            Back to Labs
           </a>
         </p>
       </div>

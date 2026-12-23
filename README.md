@@ -2,7 +2,7 @@
 
 A public history of dbt from its first release in 2016 through v2 in 2026, told through one evolving Jaffle Shop project. It supports a 20-minute recorded walkthrough and independent browsing afterwards.
 
-Published at `republicofdata.io/labs/dbt-history` (see [Publishing](#publishing)).
+Published at `republicofdata.io/labs/dbt-history` (see [Publishing](#publishing)). It is listed on Labs, https://labs.republicofdata.io/, and its masthead links back there ("Back to Labs"), without `utm_` tags.
 
 ## What the app does
 
